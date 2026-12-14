@@ -19,7 +19,7 @@ export default function Contact() {
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14, fontSize: 16 }}>
           <div><strong>Email:</strong> contact@recoveryassist.support</div>
-          <div><strong>Phone:</strong> +1(870)318-2847</div>
+          <div><strong>Phone:</strong> +1(516)523-5405</div>
           <div><strong>Live chat:</strong> Bottom-right corner of any page</div>
         </div>
       </section>
